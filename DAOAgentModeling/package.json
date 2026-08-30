@@ -6,7 +6,7 @@
   "license": "MIT",
   "dependencies": {
     "bayesjs": "^0.6.5",
-    "mathjs": "^14.5.3",
+    "mathjs": "^15.2.0",
     "monte-carlo": "^1.2.0"
   },
   "devDependencies": {
